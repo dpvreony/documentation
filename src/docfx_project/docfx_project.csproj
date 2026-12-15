@@ -22,7 +22,7 @@
 
   <ItemGroup>
     <PackageReference Include="Dhgms.DocFx.MermaidJs.Plugin" Version="5.0.79" />
-    <PackageReference Include="Docfx.App" Version="2.81.0" />
+    <PackageReference Include="Docfx.App" Version="2.82.0" />
   </ItemGroup>
 
   <!--
